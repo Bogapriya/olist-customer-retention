@@ -70,4 +70,4 @@ Customers whose **first order was late** came back **2.5%** of the time (CI 2.1�
 - Reviews and delivery dates show association, not causation.
 
 ---
-Bogapriya Muralikannan · [LinkedIn](https://www.linkedin.com/in/boga-priya-96008hb)
+Bogapriya Muralikannan · [LinkedIn]([https://www.linkedin.com/in/bogapriya/])
